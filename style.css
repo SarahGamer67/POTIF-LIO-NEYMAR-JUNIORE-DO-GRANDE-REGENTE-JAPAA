@@ -1,0 +1,106 @@
+/*Codiguin*/
+body
+{
+    color: blueviolet;
+background-color: rgb(127, 191, 255);
+}
+
+/*foto do neyma*/
+    .neymar{
+        margin-left: auto;
+        margin-right: auto;
+        border-radius: 20px;
+    }
+
+    /*Coisas do Neyma*/
+    h2{
+        color: blue;
+    }
+
+/*MENU*/
+.menu {
+     width: 100%;
+
+     background-color: #000000;
+
+     position: fixed;
+
+     top: 0;
+
+     left: 0;
+ }  
+ 
+ 
+
+ /*LISTA DO MENU*/
+ .menu ul {
+     list-style: none;
+
+     display: flex;
+
+     margin: 0;
+
+     padding: 0;
+ }  
+ /*ITENS DO MENU*/
+ .menu li {
+     
+    position: relative;
+ }  
+
+
+ /*LINKS */
+.menu a {
+     display: block;
+
+     padding: 15px 20px;
+
+     color: #2fd804;
+
+     text-decoration: none;
+ }  
+
+
+
+/* HOVER MENU */
+.menu a:hover {
+     background-color: #0328f8;
+
+     color: #3beb06;
+ }  
+
+ /*submenu*/
+ 
+ .submenu{
+
+    display: none;
+
+    position: absolute;
+
+    top: 60px;
+
+    left: 0;
+
+    background-color:brown;
+
+    min-width: 220px;
+
+    flex-direction: column;
+ }
+
+ /*ITENS DO SUBMENU*/
+ .submenu li{
+    color:ghostwhite
+
+    padding: 15px;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+ }
+
+ /*HOVER DO SUBMENU*/
+ .submenu li:hover{
+
+    background-color:forestgreen
+ }
